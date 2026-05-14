@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Office chair preview</title>
+  <desc id="desc">A mesh office chair with casters in a home workspace setting.</desc>
+  <rect width="1200" height="900" fill="#EDF0ED"/>
+  <rect x="0" y="620" width="1200" height="280" fill="#D4D9D1"/>
+  <ellipse cx="600" cy="704" rx="312" ry="46" fill="#2F3F4B" opacity=".15"/>
+  <rect x="430" y="214" width="340" height="318" rx="78" fill="#35383D"/>
+  <path d="M488 262h224v220H488z" fill="#545A60" opacity=".72"/>
+  <rect x="392" y="492" width="416" height="128" rx="52" fill="#2D3034"/>
+  <rect x="576" y="600" width="48" height="120" rx="18" fill="#596069"/>
+  <path d="M600 700 438 772M600 700l162 72M600 700v90" stroke="#596069" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="420" cy="780" r="28" fill="#2F343A"/>
+  <circle cx="780" cy="780" r="28" fill="#2F343A"/>
+  <circle cx="600" cy="800" r="28" fill="#2F343A"/>
+  <rect x="164" y="166" width="224" height="150" rx="24" fill="#B8914D" opacity=".24"/>
+  <circle cx="936" cy="230" r="86" fill="#315A7D" opacity=".14"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Floor lamp preview</title>
+  <desc id="desc">A slim floor lamp with a warm shade and weighted base.</desc>
+  <rect width="1200" height="900" fill="#EEE9DF"/>
+  <rect x="0" y="620" width="1200" height="280" fill="#D8CDBF"/>
+  <ellipse cx="640" cy="746" rx="238" ry="42" fill="#2F3F4B" opacity=".13"/>
+  <path d="M520 704C536 430 622 248 782 212" fill="none" stroke="#B8914D" stroke-width="28" stroke-linecap="round"/>
+  <rect x="516" y="390" width="32" height="318" rx="16" fill="#A77E3E"/>
+  <ellipse cx="532" cy="735" rx="146" ry="40" fill="#8A6A3A"/>
+  <path d="M758 168h156l56 150H702z" fill="#F4D69D"/>
+  <path d="M706 318h262l-42 54H748z" fill="#E5BC75"/>
+  <circle cx="836" cy="262" r="76" fill="#FFD98C" opacity=".55"/>
+  <rect x="176" y="266" width="268" height="218" rx="38" fill="#315A7D" opacity=".13"/>
+  <circle cx="280" cy="196" r="72" fill="#65846E" opacity=".24"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Lounge chair preview</title>
+  <desc id="desc">A simplified lounge chair with angled legs in a warm room.</desc>
+  <rect width="1200" height="900" fill="#EFEAE2"/>
+  <rect x="0" y="622" width="1200" height="278" fill="#D9D0C2"/>
+  <ellipse cx="612" cy="685" rx="360" ry="54" fill="#2F3F4B" opacity=".14"/>
+  <path d="M385 316c34-58 136-82 232-61 93 21 157 78 168 151l40 250H426l-65-231c-10-37-1-76 24-109z" fill="#A25F35"/>
+  <path d="M438 284c78-66 244-38 300 55l55 94H478z" fill="#C07B49"/>
+  <rect x="356" y="452" width="430" height="178" rx="46" fill="#B66E3F"/>
+  <path d="M443 622h42l-58 134h-42zM734 622h42l74 134h-42z" fill="#5C4032"/>
+  <circle cx="244" cy="225" r="92" fill="#315A7D" opacity=".18"/>
+  <rect x="910" y="188" width="72" height="390" rx="36" fill="#65846E" opacity=".36"/>
+</svg>
